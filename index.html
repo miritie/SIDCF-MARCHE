@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SID-CF — Module Marchés</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <header class="topbar">
+    <img src="assets/logo-sidcf.svg" alt="SID-CF" class="logo">
+    <div class="user-actions">
+      <span id="userName">Utilisateur : Agent CF</span>
+      <button id="btnRefresh" title="Rafraîchir">⭮</button>
+      <button id="btnPower" title="Quitter">⏻</button>
+    </div>
+  </header>
+  <aside class="sidebar">
+    <nav>
+      <a href="#/dashboard" data-nav>Tableau de bord</a>
+      <div class="nav-section">Planification</div>
+      <a href="#/ecr01a" data-nav>ECR-01A Import PPM</a>
+      <a href="#/ecr01b" data-nav>ECR-01B PPM unitaire</a>
+      <a href="#/ecr01c" data-nav>ECR-01C Fiche marché</a>
+      <div class="nav-section">Contractualisation</div>
+      <a href="#/ecr02a" data-nav>ECR-02A Procédure & PV</a>
+      <a href="#/ecr02b" data-nav>ECR-02B Recours</a>
+      <div class="nav-section">Attribution</div>
+      <a href="#/ecr03a" data-nav>ECR-03A Attribution & décision</a>
+      <a href="#/ecr03b" data-nav>ECR-03B Échéancier & clé</a>
+      <div class="nav-section">Exécution</div>
+      <a href="#/ecr04a" data-nav>ECR-04A OS & décomptes</a>
+      <a href="#/ecr04b" data-nav>ECR-04B Avenants</a>
+      <a href="#/ecr04c" data-nav>ECR-04C Garanties & résiliation</a>
+      <div class="nav-section">Clôture</div>
+      <a href="#/ecr05" data-nav>ECR-05 Clôture & réceptions</a>
+      <div class="nav-section">Outils</div>
+      <a href="#/fiche" data-nav>Fiche de vie opération</a>
+    </nav>
+  </aside>
+  <main id="app" class="app"></main>
+  <script type="module" src="js/main.js"></script>
+  <script type="module" src="js/router.js"></script>
+</body>
+</html>

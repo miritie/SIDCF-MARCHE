@@ -1,0 +1,7 @@
+{
+  "name": "sidcf-marche",
+  "private": true,
+  "scripts": {
+    "snapshot": "node tools/snapshot.js"
+  }
+}
